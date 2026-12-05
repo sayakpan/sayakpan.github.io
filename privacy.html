@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · Drawn to Why Studio</title>
+  <style>*{box-sizing:border-box}html{color-scheme:light}body{margin:0;background:#f8f7f1;color:#192c2a;font:1.05rem/1.65 'Inter',system-ui,sans-serif}header,main,footer{max-width:48rem;margin:auto;padding:1.3rem 1.5rem}header{display:flex;align-items:center;justify-content:space-between;gap:1rem;border-bottom:1px solid #c6cfca}header a:first-child{font-weight:730}nav{display:flex;gap:1rem;flex-wrap:wrap}main{padding-top:2.2rem;padding-bottom:2.4rem}h1,h2{color:#193d37;line-height:1.18;letter-spacing:-.035em}h1{font-family:Georgia,'Times New Roman',serif;font-weight:500;font-size:clamp(2.8rem,7vw,4.2rem);margin:.25rem 0 1rem}h2{font-size:1.32rem;margin:1.9rem 0 .55rem}p,ul{margin:.45rem 0 1rem}li{margin:.3rem 0}.intro{font-size:1.16rem}a{color:#075f55;text-underline-offset:.17em}a:hover,a:focus-visible{color:#122c29}a:focus-visible{outline:2px solid #156356;outline-offset:4px}footer{border-top:1px solid #c6cfca;font-size:.9rem}.current{font-weight:700}@media(max-width:510px){header{align-items:flex-start;flex-direction:column;gap:.5rem}main{padding-top:1.6rem}}</style>
+</head>
+<body>
+  <header><a href="./">Drawn to Why Studio</a><nav aria-label="Site navigation"><a href="privacy.html" aria-current="page" class="current">Privacy</a><a href="terms.html">Terms</a></nav></header>
+  <main><h1>Privacy Policy</h1>
+
+    <p class="intro">This policy describes how Drawn to Why Studio handles information when the channel owner connects a Google Account to the private uploader.</p>
+    <h2>Information the app reads and sends</h2>
+    <p>The app uses YouTube API Services. With the owner's permission, it reads the selected channel ID, its uploads playlist and recent video metadata, including titles, video IDs, tags, privacy status and scheduled publication times. That metadata can include private videos. The app uses it to confirm the channel, avoid duplicate uploads and check the status of a release.</p>
+    <p>The owner supplies original videos for publication. The app sends YouTube a video file, title, description, scheduling tag, language, audience and synthetic-media settings, visibility and requested publication time.</p>
+    <h2>Storage, access and service providers</h2>
+    <p>GitHub hosts the owner's private production repository and runs the publishing workflow in GitHub Actions. The workflow uses an OAuth refresh token held in an encrypted repository secret. Google exchanges that credential for the access needed to run the owner's authorized uploads.</p>
+    <p>The private release ledger contains the owner's own title, file checksum, source links, publication slot, chosen release time and a locally recorded acceptance flag. The current workflow checks YouTube-returned IDs, titles, tags, visibility and schedules in temporary files or working memory and keeps them out of the Git ledger. Job logs identify the slot and time. Local release confirmations requested by the owner may contain a YouTube link. Private workflow runs can also create temporary proof files.</p>
+    <p>Google and YouTube process the data needed to authorize the account and host the uploads. GitHub processes the private production files, credentials and records needed to run the workflow. The operator uses Google user data for these publishing and reconciliation features. The operator does not sell this data, use it for advertising or use it to train general-purpose AI models.</p>
+    <h2>Disconnecting and deleting data</h2>
+    <p>The owner can remove Drawn to Why Studio's access in <a href="https://security.google.com/settings/security/permissions">Google Account permissions</a> and disable the publishing workflow. The owner can delete the encrypted credential, private release records, local confirmations and associated workflow logs and artifacts. For data stored in repository history, the owner can also remove the affected history or delete the private repository.</p>
+    <p>To request deletion or ask a privacy question, open a <a href="https://github.com/sayakpan/sayakpan.github.io/issues">support issue</a> with the subject “Data deletion” or “Privacy question.” The issue is public. Keep credentials, private video links and account details out of the issue. The operator can verify a request through the owner's existing access before acting.</p>
+    <p>To change or delete a video or cancel its scheduled publication on YouTube, use <a href="https://studio.youtube.com/">YouTube Studio</a>. Removing private workflow records or revoking app access leaves videos already uploaded to YouTube under the channel owner's control.</p>
+    <h2>Platform policies</h2>
+    <p>Drawn to Why Studio's use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy#additional_requirements_for_specific_api_scopes">Google API Services User Data Policy, including its Limited Use requirements</a>. Google explains its handling of information in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. GitHub hosts these public pages and may process connection information such as IP addresses under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Privacy Statement</a>.</p>
+    <p>Use of YouTube is also subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+  </main>
+  <footer><a href="https://github.com/sayakpan/sayakpan.github.io/issues">Contact the operator</a></footer>
+</body>
+</html>
